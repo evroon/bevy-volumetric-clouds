@@ -35,9 +35,9 @@ use bevy_volumetric_clouds::CloudsPlugin;
 app.add_plugins(CloudsPlugin);
 ```
 
-Look at [the minimal example](examples/minimal.rs) for a working example.
+Look at [the minimal example](https://github.com/evroon/bevy-volumetric-clouds/blob/master/examples/minimal.rs) for a working example.
 
-The [the demo example](examples/demo.rs) features a usable demo where you can move the camera around
+The [the demo example](https://github.com/evroon/bevy-volumetric-clouds/blob/master/examples/demo.rs) features a usable demo where you can move the camera around
 and use a UI to change the configuration of the cloud rendering
 (if you run it with the `fly_camera` and `debug` features):
 
@@ -81,4 +81,4 @@ There are a few features:
 
 ## License
 
-Licensed under [MIT](https://choosealicense.com/licenses/mit/), see [LICENSE](./LICENSE).
+Licensed under [MIT](https://choosealicense.com/licenses/mit/), see [LICENSE](https://github.com/evroon/bevy-volumetric-clouds/blob/master/LICENSE).

@@ -1,4 +1,4 @@
-//! Camera movement logic based on <https://github.com/mcpar-land/bevy_fly_camera>
+//! Camera movement logic based on <https://crates.io/crates/bevy_fly_camera>
 //!
 //! See [`KeyBindings`] as to how to use this plugin.
 use bevy::{
